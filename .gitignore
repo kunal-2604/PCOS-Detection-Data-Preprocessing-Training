@@ -1,0 +1,57 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Data (do not track large datasets or generated outputs)
+new_data/
+raw_data/
+processed_data/
+# If you prefer not to commit the generated split, uncomment:
+# dataset/
+
+# Model weights / checkpoints
+models/*.pth
+models/*.pt
+models/*.ckpt
+# To ignore the whole models/ folder instead, uncomment:
+# models/
+
+# XAI outputs and plots
+gradcam_output/
+lime_output/
+shap_output/
+prediction_result.png
+lime_result.png
+gradcam_colab.ipynb
+gradcam.py
+lime_explain.ipynb
+lime_explain.py
+shap_colab.ipynb
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+
+# Packaging / build
+build/
+dist/
+pip-wheel-metadata/
